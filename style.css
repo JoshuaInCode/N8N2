@@ -1,0 +1,21 @@
+header{
+    background-color: #403F6F;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #403F6F;
+    padding: 20px;
+}
+
+footer {
+    background-color: #403F6F;
+    text-align: center;
+    padding: 10px;
+}   
